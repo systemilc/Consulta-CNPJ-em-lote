@@ -1,0 +1,5 @@
+{
+  "name": "Consulta CNPJ em Lote",
+  "description": "Sistema para consulta de múltiplos CNPJs com extração de dados da Receita Federal.",
+  "requestFramePermissions": []
+}
